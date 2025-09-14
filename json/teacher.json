@@ -1,0 +1,28 @@
+{
+    "1": {
+        "name": "kaveh",
+        "family": "arabi",
+        "code": 1,
+        "mobile_number": "1",
+        "date_birth": "1387/1/1",
+        "ostan": "zanjan",
+        "shahr": "",
+        "pelak": "",
+        "kooche": "",
+        "code_posti": "0",
+        "vahed": "0",
+        "semat": "teacher",
+        "sabghe": 3,
+        "password": "1",
+        "students": [
+            "kaveh",
+            "kaveh"
+        ],
+        "classes": [
+            "name : python , time : 2 , teachers : ['1 : kaveh-arabi'] , price : 1"
+        ],
+        "code_meli": "",
+        "salary": "",
+        "herfeh": "photoshop"
+    }
+}

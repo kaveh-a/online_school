@@ -1,0 +1,74 @@
+{
+    "python_advance": {
+        "course_type": "programming",
+        "course_time": "2:30 until 7",
+        "course_date": "1387/1/1",
+        "course_price": "50000",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": [
+            "kaveh -> in person"
+        ]
+    },
+    "course_type": [
+        "programming",
+        "network",
+        "security",
+        "ai",
+        "design",
+        "game"
+    ],
+    "python": {
+        "course_type": "programming",
+        "course_time": "2",
+        "course_date": "start: 1401/1/1   end: 1401/2/2",
+        "course_price": "1",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": [
+            "kaveh -> in person"
+        ]
+    },
+    "python_ad": {
+        "course_type": "programming",
+        "course_time": "1",
+        "course_date": "start: 1401/1/1   end: 1401/2/2",
+        "course_price": "1",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": []
+    },
+    "python_1": {
+        "course_type": "programming",
+        "course_time": "1",
+        "course_date": "start: 1401/1/1   end: 1401/2/2",
+        "course_price": "1",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": []
+    },
+    "": {
+        "course_type": "programming",
+        "course_time": "1",
+        "course_date": "start: 1401/1/1   end: 1401/2/2",
+        "course_price": "1",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": []
+    },
+    "python_adva": {
+        "course_type": "programming",
+        "course_time": "1",
+        "course_date": "start: 1401/1/1   end: 1401/2/2",
+        "course_price": "12",
+        "teachers": [
+            "1 : kaveh-arabi"
+        ],
+        "students": []
+    }
+}

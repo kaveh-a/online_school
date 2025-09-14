@@ -1,0 +1,67 @@
+{
+    "employees": {
+        "1": {
+            "name": "kaveh",
+            "family": "arabi",
+            "code": 1,
+            "mobile_number": "1",
+            "date_birth": "1387/1/1",
+            "ostan": "zanjan",
+            "shahr": "",
+            "pelak": "",
+            "kooche": "",
+            "code_posti": "0",
+            "vahed": "0",
+            "semat": "teacher",
+            "sabghe": 3,
+            "password": "1",
+            "students": [],
+            "classes": [],
+            "code_meli": "",
+            "salary": "",
+            "herfeh": "photoshop"
+        },
+        "49920430": {
+            "name": "kaveh",
+            "family": "skjdfh",
+            "code": 49920430,
+            "mobile_number": "09019766526",
+            "date_birth": "1387/1/1",
+            "ostan": "yazd",
+            "shahr": "eslam",
+            "pelak": "1",
+            "kooche": "soam",
+            "code_posti": "0",
+            "vahed": "12",
+            "semat": "teacher",
+            "sabghe": 4,
+            "password": "09019766526",
+            "code_meli": "",
+            "salary": ""
+        },
+        "87082240": {
+            "name": "",
+            "family": "",
+            "code": 87082240,
+            "mobile_number": "09019766526",
+            "date_birth": "1387/1/1",
+            "ostan": "ilam",
+            "shahr": "eslam",
+            "pelak": "1",
+            "kooche": "jkasdlaj",
+            "code_posti": "123341566",
+            "vahed": "1",
+            "semat": "teacher",
+            "sabghe": 4,
+            "password": "09019766526",
+            "code_meli": "",
+            "salary": ""
+        }
+    },
+    "admin": {
+        "username": "main_admin",
+        "name": "kaveh",
+        "family": "arabi",
+        "password": "admin"
+    }
+}

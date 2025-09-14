@@ -1,0 +1,71 @@
+{
+    "1": {
+        "name": "kaveh",
+        "family": "arabi",
+        "student_code": 1,
+        "mobile_number": "09100657828",
+        "password": "1",
+        "courses": [],
+        "scores": [],
+        "teacher": [
+            "kaveh",
+            "kaveh"
+        ],
+        "presence_absence": []
+    },
+    "10737917": {
+        "name": "",
+        "family": "",
+        "student_code": 10737917,
+        "mobile_number": "1234",
+        "password": "1234",
+        "courses": [],
+        "scores": [],
+        "teacher": [],
+        "presence_absence": []
+    },
+    "60150955": {
+        "name": "kaveh",
+        "family": "arabi",
+        "student_code": 60150955,
+        "mobile_number": "09019766526",
+        "password": "09019766526",
+        "courses": [],
+        "scores": [],
+        "teacher": [],
+        "presence_absence": []
+    },
+    "61911020": {
+        "name": "kaveh",
+        "family": "arabi",
+        "student_code": 61911020,
+        "mobile_number": "09019766526",
+        "password": "09019766526",
+        "courses": [],
+        "scores": [],
+        "teacher": [],
+        "presence_absence": []
+    },
+    "64738078": {
+        "name": "kavekjdsasd",
+        "family": "asdadsd",
+        "student_code": 64738078,
+        "mobile_number": "09019766526",
+        "password": "09019766526",
+        "courses": [],
+        "scores": [],
+        "teacher": [],
+        "presence_absence": []
+    },
+    "81203512": {
+        "name": "kaveh",
+        "family": "arabi",
+        "student_code": 81203512,
+        "mobile_number": "09019766526",
+        "password": "09019766526",
+        "courses": [],
+        "scores": [],
+        "teacher": [],
+        "presence_absence": []
+    }
+}
